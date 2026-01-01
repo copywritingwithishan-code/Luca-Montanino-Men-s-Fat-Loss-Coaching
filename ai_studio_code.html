@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luca Montanino | Transform Your Body in 4-6 Months</title>
+    <meta name="description" content="Lose 10-20kg and build the lean physique you deserve. Proven system that's helped 50+ men transform their bodies.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: #1a0b2e;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(26, 11, 46, 0.95);
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .nav-button {
+            background: #7c3aed;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.95em;
+        }
+
+        .nav-button:hover {
+            background: #6d28d9;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a0b2e 0%, #2d1b4e 100%);
+            padding: 140px 30px 100px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(124, 58, 237, 0.1) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(124, 58, 237, 0.2);
+            color: #a78bfa;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 25px;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #7c3aed;
+            color: white;
+            padding: 18px 45px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin: 10px;
+        }
+
+        .cta-button:hover {
+            background: #6d28d9;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.3);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Social Proof */
+        .social-proof {
+            text-align: center;
+            padding: 30px 30px 0;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9em;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2em;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        /* Quick Info Section */
+        .quick-info {
+            background: #1a0b2e;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(124, 58, 237, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        .info-item {
+            padding: 40px;
+            border-right: 1px solid rgba(124, 58, 237, 0.2);
+            border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        .info-item:nth-child(2n) {
+            border-right: none;
+        }
+
+        .info-item:nth-last-child(-n+2) {
+            border-bottom: none;
+        }
+
+        .info-question {
+            font-size: 1.1em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #a78bfa;
+        }
+
+        .info-answer {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.7;
+        }
+
+        /* Results Section */
+        .results {
+            background: linear-gradient(135deg, #2d1b4e 0%, #1a0b2e 100%);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .result-card {
+            text-align: center;
+            padding: 40px 30px;
+            background: rgba(124, 58, 237, 0.1);
+            border-radius: 15px;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .result-card:hover {
+            background: rgba(124, 58, 237, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .result-number {
+            font-size: 3em;
+            font-weight: 800;
+            color: #7c3aed;
+            margin-bottom: 10px;
+        }
+
+        .result-label {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1em;
+            font-weight: 500;
+        }
+
+        /* Process Section */
+        .process {
+            background: #1a0b2e;
+        }
+
+        .process-steps {
+            display: grid;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .process-step {
+            background: rgba(124, 58, 237, 0.05);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 30px;
+            align-items: start;
+            transition: all 0.3s ease;
+        }
+
+        .process-step:hover {
+            background: rgba(124, 58, 237, 0.1);
+            border-color: rgba(124, 58, 237, 0.3);
+        }
+
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+            color: white;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            font-weight: 800;
+        }
+
+        .step-content h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .step-content p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+            font-size: 1.05em;
+        }
+
+        /* Story Section */
+        .story {
+            background: linear-gradient(135deg, #2d1b4e 0%, #1a0b2e 100%);
+        }
+
+        .story-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .story-content h3 {
+            font-size: 2.2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .story-content p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 25px;
+        }
+
+        .highlight-box {
+            background: rgba(124, 58, 237, 0.15);
+            border-left: 4px solid #7c3aed;
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 10px;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        /* Transformation Section */
+        .transformations {
+            background: #1a0b2e;
+        }
+
+        .transformation-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .transformation-card {
+            background: rgba(124, 58, 237, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .transformation-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(124, 58, 237, 0.4);
+        }
+
+        .transformation-image {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5em;
+            font-weight: 600;
+        }
+
+        .transformation-details {
+            padding: 30px;
+        }
+
+        .transformation-details h3 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .transformation-details p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+        }
+
+        /* Who Section */
+        .who-section {
+            background: linear-gradient(135deg, #2d1b4e 0%, #1a0b2e 100%);
+        }
+
+        .who-grid {
+            display: grid;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .who-category h3 {
+            font-size: 2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .who-category.not-for h3 {
+            color: #ef4444;
+        }
+
+        .who-category.for h3 {
+            color: #10b981;
+        }
+
+        .who-items {
+            display: grid;
+            gap: 25px;
+        }
+
+        .who-item {
+            background: rgba(124, 58, 237, 0.05);
+            padding: 35px;
+            border-radius: 15px;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        .who-item h4 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .who-item p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+            font-size: 1.05em;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+            text-align: center;
+            padding: 100px 30px;
+        }
+
+        .final-cta h2 {
+            font-size: 3em;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+
+        .final-cta p {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.95);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .final-cta .cta-button {
+            background: white;
+            color: #7c3aed;
+            font-size: 1.2em;
+            padding: 20px 50px;
+        }
+
+        .final-cta .cta-button:hover {
+            background: #f3f4f6;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .final-note {
+            margin-top: 30px;
+            font-size: 0.95em;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* Footer */
+        footer {
+            background: #0f0620;
+            padding: 60px 30px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .social-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        .social-links a:hover {
+            color: #7c3aed;
+        }
+
+        footer p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.95em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2em;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1em;
+            }
+
+            .section-title {
+                font-size: 2em;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .info-item {
+                border-right: none !important;
+            }
+
+            .results-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .process-step {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .transformation-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .final-cta h2 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">LUCA MONTANINO</div>
+                <a href="#apply" class="nav-button">APPLY NOW</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Attention: Men Struggling With Body Fat</div>
+            <h1>Want To Transform Your Body in 4-6 Months?</h1>
+            <p class="subtitle">Discover The Proven System That's Helped 50+ Men Lose 10-20kg, Build Lean Muscle, and Achieve the Confidence They Deserve (Even If You've Failed Every Diet Before)</p>
+            <a href="#apply" class="cta-button">APPLY TO WORK WITH LUCA</a>
+            <a href="#how" class="cta-button cta-secondary">See How It Works</a>
+        </div>
+    </section>
+
+    <div class="social-proof">
+        "Luca's system helped me lose 19kg in 18 weeks. If you're serious about transforming your body, listen to him."
+    </div>
+
+    <!-- Quick Info Section -->
+    <section class="quick-info">
+        <div class="container">
+            <h2 class="section-title">Everything You Need To Know<br>(In 60 Seconds)</h2>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-question">Who is this for?</div>
+                    <div class="info-answer">Men who are tired of being overweight, lacking confidence, and ready to make a real change.</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-question">What does Luca do?</div>
+                    <div class="info-answer">I help men lose 10-20kg of body fat and build sustainable, lean physiques through proven systems.</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-question">How long is the program?</div>
+                    <div class="info-answer">4-6 months depending on your goals and starting point.</div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-question">What makes this different?</div>
+                    <div class="info-answer">No BS. No shortcuts. Just a proven 6-step system that actually works when you commit to it.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results">
+        <div class="container">
+            <h2 class="section-title">Real Results From Real Men</h2>
+            <p class="section-subtitle">These aren't photoshopped transformations or fake testimonials. These are actual results from men who followed the system.</p>
+            
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-number">19kg</div>
+                    <div class="result-label">Lost in 18 Weeks (Luca's Personal Transformation)</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">50+</div>
+                    <div class="result-label">Men Successfully Transformed</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">10-20kg</div>
+                    <div class="result-label">Average Fat Loss Per Client</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="how">
+        <div class="container">
+            <h2 class="section-title">The 6-Step System</h2>
+            <p class="section-subtitle">This is the exact framework I used to go from 92kg to 73kg—and the same system my clients use to achieve life-changing results.</p>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Set Clear Goals</h3>
+                        <p>Calculate your target weight, body fat percentage, and realistic timeline. You need to know exactly where you're going before you start the journey.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Track Your Progress</h3>
+                        <p>Monitor your weight, take progress photos, and measure key metrics weekly. Data drives decisions and keeps you accountable when motivation fades.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Build Your Blueprint</h3>
+                        <p>Get a personalized nutrition plan, training program, and daily activity targets designed specifically for your lifestyle and goals.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Course Correct Weekly</h3>
+                        <p>Adjust your calories, steps, and training based on weekly results. This ensures you stay on track even when progress stalls.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Master Consistency</h3>
+                        <p>Learn how to handle social events, travel, and busy periods without ruining your progress. This is about long-term lifestyle changes.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Sustainable Maintenance</h3>
+                        <p>Once you hit your goal, we implement a strategy to keep the weight off forever. No more yo-yo dieting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta" id="apply">
+        <div class="container">
+            <h2>Ready To Start Your Transformation?</h2>
+            <p>I only work with a limited number of men at a time to ensure maximum results. If you are serious about changing your life, apply now.</p>
+            <a href="#" class="cta-button">BOOK YOUR STRATEGY CALL</a>
+            <p class="final-note">No commitment required. Just a conversation to see if we're a fit.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <p>&copy; 2024 Luca Montanino. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
